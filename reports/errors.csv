@@ -1,0 +1,501 @@
+text,label,pred,conf,kind,group
+"purani chat delete kar di, storage kam thi",normal,evasion,0.9726463171142589,hardneg,normal_hardneg_29
+"bhi tera hisaab bahut tez hai maths mein, mujhe bhi sikha  ✅",normal,threat,0.9712471502987983,hardneg,normal_hardneg_42
+"purani chat delete kar di, storage kam thi abhi 😂",normal,evasion,0.9705951353421426,hardneg,normal_hardneg_29
+"bhi tera hisaab bahut tez hai maths mein, mujhe bhi sikha samjha",normal,threat,0.9705362131011208,hardneg,normal_hardneg_42
+"sun purani chat delete kar di, storage kam thi abhi",normal,evasion,0.9701157244338567,hardneg,normal_hardneg_29
+"suno, purani chat delete kar di, storage kam thi",normal,evasion,0.9695105828844978,hardneg,normal_hardneg_29
+"bhi purani chat delete kar di, storage kam thi haan? 🔥",normal,evasion,0.969474040021825,hardneg,normal_hardneg_29
+"acha purani chat delete kar di, storage kam thi abhi",normal,evasion,0.9693566350819918,hardneg,normal_hardneg_29
+"purani chat delete kar di, storage kam thi ok bye",normal,evasion,0.9691415818428012,hardneg,normal_hardneg_29
+"bhai purani chat delete kar di, storage kam thi abhi",normal,evasion,0.9685748478811723,hardneg,normal_hardneg_29
+"are sun na, purani chat delete kar di, storage kam thi",normal,evasion,0.9684407254004724,hardneg,normal_hardneg_29
+"sun purani chat delete kar di, storage kam thi ...",normal,evasion,0.9683569347807809,hardneg,normal_hardneg_29
+"bhai tera hisaab bahtu tez hain maths mein, mujhe bhi sikha haan?",normal,threat,0.9680985136800873,hardneg,normal_hardneg_42
+"purani chat delete kr di, storage kam thi !!",normal,evasion,0.9678100968182085,hardneg,normal_hardneg_29
+"purani chat delete kar di, storage kam thi jaldi",normal,evasion,0.9677975956618203,hardneg,normal_hardneg_29
+"suno, purani chat delete kro di, storage kam thi",normal,evasion,0.9675357024468357,hardneg,normal_hardneg_29
+"arre purani chat delete kar di, storage kam thi 🙏",normal,evasion,0.967353963770914,hardneg,normal_hardneg_29
+"boss purani chat delete kar di, storage kam thi 🤔",normal,evasion,0.9673077817884902,hardneg,normal_hardneg_29
+"ok so purani chat delete kar di, storage kam thi ?? 😎",normal,evasion,0.9672447964750107,hardneg,normal_hardneg_29
+"haan sun purani chat delete kar di, storage kam thi !! ✅",normal,evasion,0.9670471086035674,hardneg,normal_hardneg_29
+"Purani chat delete kro di, storage kam thi done?",normal,evasion,0.9669841303537873,hardneg,normal_hardneg_29
+"PURANI CHAT DELETE KAR DI, STORAGE KAM THI BATAA DENA",normal,evasion,0.966671975935952,hardneg,normal_hardneg_29
+"DEKH PURANI CHAT DELETE KAR DI, STORAGE KAM THI 🙏",normal,evasion,0.9664613713427305,hardneg,normal_hardneg_29
+"yaar purani chat delete kr di, storage kam thi 🤔",normal,evasion,0.9659716802820798,hardneg,normal_hardneg_29
+"purani chat delete kar di, storage kam thi dhyan rakhna",normal,evasion,0.9659519810042264,hardneg,normal_hardneg_29
+"oyeee purani chat delete kar di, storage kam thi",normal,evasion,0.9658099154735985,hardneg,normal_hardneg_29
+"bhaiya purani chat delete kar di, storage kam thi ... 😂",normal,evasion,0.965760103777575,hardneg,normal_hardneg_29
+"purani chat delete kar di, storage kam thi bata dyna",normal,evasion,0.9656294425909359,hardneg,normal_hardneg_29
+"oye tera hisaab bahut tez hain maths mein, mujhe bhi sikha ✅",normal,threat,0.9654749227579605,hardneg,normal_hardneg_42
+"oye purani chat delete kar di, storage kam thi done? 👍",normal,evasion,0.9653653751013178,hardneg,normal_hardneg_29
+"purani chat delete kro di, storage kam thi pakka 👉",normal,evasion,0.9653373524324924,hardneg,normal_hardneg_29
+"oye tera hisaab bahut tez hai maths main, mujhe bhi sikha reply kar 🤔",normal,threat,0.9653261664113156,hardneg,normal_hardneg_42
+"yaar purani chat delete kr di, storage kam thi ok?",normal,evasion,0.9646316746848843,hardneg,normal_hardneg_29
+"acha purani chat delete kar di, storage kam thi jaldi 🙏",normal,evasion,0.9644387710600157,hardneg,normal_hardneg_29
+"purani chat delete kro di, storage kam thi bata dena",normal,evasion,0.9644027919568948,hardneg,normal_hardneg_29
+"Bhaiya purani chat delete kar di, storage kam thi jaldi",normal,evasion,0.9643704036073356,hardneg,normal_hardneg_29
+"acha purani chat delete kar di, storage kam thi samjha?",normal,evasion,0.9643009030959067,hardneg,normal_hardneg_29
+"purani chat delete kar di, storage kam thi theek hai? 👉",normal,evasion,0.9642428586203392,hardneg,normal_hardneg_29
+"arre purani chat delete kr di, storage kam thi 😎",normal,evasion,0.964067330432603,hardneg,normal_hardneg_29
+"brooo purani chat delete kar di, storage kam thi 💯",normal,evasion,0.9637240933028121,hardneg,normal_hardneg_29
+"oye tera hisaab bahut tez hai maths main, mujhe bhi sikha ok bye 😎",normal,threat,0.9632772392112621,hardneg,normal_hardneg_42
+"yaar purani chat delete kro di, storage kam thi jaldi 🙏",normal,evasion,0.9628972411494946,hardneg,normal_hardneg_29
+"purani chat delete kr di, storage kam thi bataa dena",normal,evasion,0.9628307019997804,hardneg,normal_hardneg_29
+"hello, purani chat delete kro di, storage kam thi 😂",normal,evasion,0.9627589304503235,hardneg,normal_hardneg_29
+"tera hisaab bahut tez h maths mai, mujhe bhi sikha",normal,threat,0.9623863753680711,hardneg,normal_hardneg_42
+"ACHA PURANI CHAT DELETE KAR DI, STORAGE KAM THI THEEK H? ✅",normal,evasion,0.9623749981812805,hardneg,normal_hardneg_29
+"purani chat delete kar di, storage kam thi dhyan rakhnaa",normal,evasion,0.9623643993135729,hardneg,normal_hardneg_29
+"are sun na, purani chat delete kar di, storage kam thi dhyan rakhna",normal,evasion,0.9623589567857128,hardneg,normal_hardneg_29
+"yaar tera hisaab bahut tez hain maths mein, mujhe bhi sikha",normal,threat,0.9611966937494317,hardneg,normal_hardneg_42
+"bro tera hisaab bahhut tez hai maths mein, mujhe bhi sikha",normal,threat,0.9610360940755153,hardneg,normal_hardneg_42
+"bhai purani chat delete kr di, storage kam thi jaldi",normal,evasion,0.9607547917351433,hardneg,normal_hardneg_29
+"ok so tera hisaab bahut tez hae maths mein, mujhe bhi sikha ??",normal,threat,0.9602942689887648,hardneg,normal_hardneg_42
+"oye purani chat delete kar di, storage kam thi dhyan rkhna",normal,evasion,0.9602634694867245,hardneg,normal_hardneg_29
+"listen, purani chat delete kro di, storage kam thi haan? 😂",normal,evasion,0.9600712436170161,hardneg,normal_hardneg_29
+"ek kaam kar, purani chat delete kar di, storage kam thi done? 🤔",normal,evasion,0.9599254211336606,hardneg,normal_hardneg_29
+"ok so tera hisaab bahut tez hai maths mein, mujhe bhi sikha !!",normal,threat,0.9598912526938738,hardneg,normal_hardneg_42
+"Purani chat delete kro di, storage kam thi donee?",normal,evasion,0.959656176945782,hardneg,normal_hardneg_29
+"dekh tera hisaab bahut tez hain maths mein, mujhe bhi sikha 😂",normal,threat,0.9595976894883159,hardneg,normal_hardneg_42
+"EK KAAM KAR, PURANI CHAT DELETE KAR DI, STORAGE KAM THI OK BYE 🤔",normal,evasion,0.9595742117346785,hardneg,normal_hardneg_29
+"haan sun purani chat delete kar di, storage kam thi reply kar",normal,evasion,0.9593369869978017,hardneg,normal_hardneg_29
+"oye purani chat delete kr di, storage kam thi dhyan rakhna",normal,evasion,0.9590993457623255,hardneg,normal_hardneg_29
+"oye tera hisaab bahut tez hai maths mein, mujhe bhi sikha ok?",normal,threat,0.9583324615807038,hardneg,normal_hardneg_42
+"dekh tera hisaab bahut tez hain maths mein, mujhe bhi sikha jaldi",normal,threat,0.9581560016552215,hardneg,normal_hardneg_42
+"ok sooo purani chat delete kar di, storage kam thi pakka ✅",normal,evasion,0.9577605525324321,hardneg,normal_hardneg_29
+"yaar tera hisaab bahut tez hain maths mein, mujhe bhi sikha ok bye 🙏",normal,threat,0.957694094563151,hardneg,normal_hardneg_42
+"boss purani chat delete kar di, storage kam thi reply kar 🔥",normal,evasion,0.9574417249565204,hardneg,normal_hardneg_29
+"ok so tera hisaab bahut tez hai maths mein, mujhe bhi sikha ok 👍",normal,threat,0.9571209015477381,hardneg,normal_hardneg_42
+"sun phone format krna padega, virus aa gaya dhan rakhna ✅",normal,evasion,0.9555244963650326,hardneg,normal_hardneg_36
+"boss tera hisaab bahut tez hai maths mein, mujhe bhi sikha",normal,threat,0.9554354109016289,hardneg,normal_hardneg_42
+"oye tera hisaab bahut tez hain maths mein, mujhe bhi sikha theek hai? 😎",normal,threat,0.9553628939773322,hardneg,normal_hardneg_42
+"ek kaam kr, tera hisaab bahut tez hai maths mai, mujhe bhi sikha !! 👉",normal,threat,0.9549874943766296,hardneg,normal_hardneg_42
+"sun tera hisaab bahut tez hai maths mein, mujhe bhi sikha",normal,threat,0.9547929501921839,hardneg,normal_hardneg_42
+"boss tera hisaab bahut tez hai maths me, mujhe bhi sikha",normal,threat,0.95478904797673,hardneg,normal_hardneg_42
+"tera hisaab bahut tez hai maths mein, mujhe bhi sikha reply kar ✅",normal,threat,0.9546964380556228,hardneg,normal_hardneg_42
+"bhaiya tera hisaab bahut tez hai maths mein, mujhe bhi sikha 🔥",normal,threat,0.9534974070148786,hardneg,normal_hardneg_42
+"haan sun tera hisaab bahut tez hae maths mein, mujhe bhi sikha ??",normal,threat,0.9533532329583987,hardneg,normal_hardneg_42
+"ACHA TERA HISAAB BAHUT TEZ H MATHS MAI, MUJHE BHI SIKHA DHYAN RAKHNA",normal,threat,0.9524768404409905,hardneg,normal_hardneg_42
+"Tera hisaab bahut tez hai maths mein, mujhe bhi sikha reply kr ✅",normal,threat,0.9520974731598527,hardneg,normal_hardneg_42
+"tera hisaab bahut tez hai maths mein, mujhe bhi sikha 💯",normal,threat,0.9518243533867113,hardneg,normal_hardneg_42
+"hello, tera hisaab bahut tez hai maths mein, mujhe bhi sikha ...",normal,threat,0.9517102524697627,hardneg,normal_hardneg_42
+"arre tera hisaab bahut tez hai maths mein, mujhe bhi sikha !! ✅",normal,threat,0.9510428801178205,hardneg,normal_hardneg_42
+"bhaiya tera hisaab bahut tez hai maths me, mujhe bhi sikha ok? 🙏",normal,threat,0.9507739540068049,hardneg,normal_hardneg_42
+"arre tera hisaab bahut tez hai maths me, mujhe bhi sikha  😎",normal,threat,0.950733633545903,hardneg,normal_hardneg_42
+"yaar tera hisaab bahut tez hai maths me, mujhe bhi sikkha !!",normal,threat,0.9502350340919917,hardneg,normal_hardneg_42
+"suno, tera hisaab bahut tez hai maths mein, mujhe bhi sikha ok? ✅",normal,threat,0.950189434383912,hardneg,normal_hardneg_42
+"arre tera hisaab bahut tez hain maths me, mujhe bhi sikha dhyan rakhna 👉",normal,threat,0.949324279501279,hardneg,normal_hardneg_42
+"tera hisaab bahut tez hai maths me, mujhe bhi sikha ...",normal,threat,0.9489979941344947,hardneg,normal_hardneg_42
+"boss tera hisaab bahut tez hai maths mein, mujhe bhi sikha haan? 😂",normal,threat,0.9482568385360257,hardneg,normal_hardneg_42
+"Tera hisaab bahut tez hai maths mai, mujhe bhi sikha bata dena ✅",normal,threat,0.9476969159079003,hardneg,normal_hardneg_42
+"sun tera hisaab bahut tez hai maths mein, mujhe bhi sikha done?",normal,threat,0.9474936627319989,hardneg,normal_hardneg_42
+"achaaa tera hisaab bahut tez hai maths mein, mujhe bhi sikha !!",normal,threat,0.946668056833583,hardneg,normal_hardneg_42
+"suno, tera hisaab bahut tez hai maths me, mujhe bhi sikha bata dena 🔥",normal,threat,0.9465259810886354,hardneg,normal_hardneg_42
+"bhaiya tera hisaab bahut tez hai maths me, mujhe bhi sikah samjha? 😂",normal,threat,0.9421305051674471,hardneg,normal_hardneg_42
+"hello, tera hisaab bahut tez hai maths mein, mujhe bhi sikha abhi",normal,threat,0.9416993347116379,hardneg,normal_hardneg_42
+"ok sooo tera hisaab bahut tez hai maths mein, mujhe bhi sikha reply kro 👍",normal,threat,0.9412551767217886,hardneg,normal_hardneg_42
+"ek kaam kr, tera hisaab bahut tez hai maths mai, mujhe bhi sihka theek hai? ✅",normal,threat,0.9406344486814695,hardneg,normal_hardneg_42
+"boss tera hisaab bahut tez hai maths mein, mujhe bhi sikha samjha? 🙏",normal,threat,0.93922798704192,hardneg,normal_hardneg_42
+"arreee tera hisaab bahut tez hai maths main, mujhe bhi sikha samjha? ✅",normal,threat,0.9391638252799899,hardneg,normal_hardneg_42
+"arre tera hisaab bahut tez hai maths mein, mujhe bhi sikha abhi",normal,threat,0.939124131085299,hardneg,normal_hardneg_42
+"boss phoneee format kara padega, virus aa gaya ok? ✅",normal,evasion,0.9390247935911273,hardneg,normal_hardneg_36
+"phone format karna padega, virus aa gaya theek h",normal,evasion,0.9384156349947479,hardneg,normal_hardneg_36
+"ek kaam kar, tera hisaab bahut tez hai maths mein, mujhe bhi sikha fir baat karte hain",normal,threat,0.938232950388081,hardneg,normal_hardneg_42
+"suo, tera hisaab bahut tez hain maths mein, mujhe bhi sikha",normal,threat,0.9376075663016789,hardneg,normal_hardneg_42
+"hello, phone format krna padega, virus aa gaya",normal,evasion,0.9370296982384533,hardneg,normal_hardneg_36
+"Yaar phone format karrna padega, virus aa gaya",normal,evasion,0.9354067226260724,hardneg,normal_hardneg_36
+"phone format krna padega, virus aa gaya 😎",normal,evasion,0.9349340745217262,hardneg,normal_hardneg_36
+"tera hisaab bahut tez hai maths mein, mujhe bhi sikha bata dedena 🔥",normal,threat,0.9342849459845078,hardneg,normal_hardneg_42
+"hello, phone format karna padega, virus aa gaya bataa dena ✅",normal,evasion,0.9341742873304647,hardneg,normal_hardneg_36
+"listen, teraaa hisaab bahut tez hai maths mein, mujhe bhi sikha",normal,threat,0.9321943873118906,hardneg,normal_hardneg_42
+"Haan sun phone format karna padega, virus aa gaya samjha",normal,evasion,0.9317015685329914,hardneg,normal_hardneg_36
+"boss 15 hazara ka payment ruka hua h, kiya karna hai",financial,normal,0.9306634301584853,explicit,financial_explicit_17
+"phone format karna padega, virus aa gaya samjha",normal,evasion,0.9302985010133363,hardneg,normal_hardneg_36
+"purani chat dlete kro di, storage kam thi ?? ✅",normal,evasion,0.9301051078368029,hardneg,normal_hardneg_29
+"sun ab bhi saamjh ja, meri baat dobara nahi hogi pakka",threat,evasion,0.9299010225310331,coded,threat_coded_7
+"Teraaa hisaab bahut tez hai maths mein, mujhe bhi sikha fir baat karte hain ✅",normal,threat,0.9291057114614051,hardneg,normal_hardneg_42
+"teraaa hisaab bahut tez hai maths mein, mujhe bhi sikha dhyan rakhna",normal,threat,0.9260167940025923,hardneg,normal_hardneg_42
+"Suno, phone format krna padega, virus aa gaya theek hai?",normal,evasion,0.9241925632147693,hardneg,normal_hardneg_36
+"Listen, phone format krna padega, virus aa gaya ?? 💯",normal,evasion,0.9240264099882398,hardneg,normal_hardneg_36
+"Hello, phone format karnaa padega, virus aa gaya abhii",normal,evasion,0.923512057219857,hardneg,normal_hardneg_36
+"hello, phone format karna padega, virus aa gaya reply kar 🤔",normal,evasion,0.9231125342508824,hardneg,normal_hardneg_36
+"oye phone format karna padega, virus aa gaya",normal,evasion,0.9225870971120211,hardneg,normal_hardneg_36
+"listen, phone format kaarna padega, virus aa gaya samjha?",normal,evasion,0.921649127380416,hardneg,normal_hardneg_36
+"bro phone format karna padega, virus aa gaya",normal,evasion,0.9198474703719652,hardneg,normal_hardneg_36
+"ok so phone format karna padega, virus aa gaya dhyan rakhna 🔥",normal,evasion,0.9164750079783862,hardneg,normal_hardneg_36
+"OK SO PRANI CHAT DELETE KAR DI, STORAGE KAM THI !!",normal,evasion,0.916461711545244,hardneg,normal_hardneg_29
+"suno, phone format karna padega, virus aa gaya ??",normal,evasion,0.9154979848840566,hardneg,normal_hardneg_36
+"phone format karna padega, virus aa gaya !!",normal,evasion,0.9154963997866276,hardneg,normal_hardneg_36
+"ok so phone format karna padega, virus aa gaya ok?",normal,evasion,0.9154279550989485,hardneg,normal_hardneg_36
+"ek kaam kr, phone format karnaa padega, virus aa gaya 🤔",normal,evasion,0.9153016995099641,hardneg,normal_hardneg_36
+"acha phone format karna padega, virus aa gaya dhyaan rakhna",normal,evasion,0.9148350891653002,hardneg,normal_hardneg_36
+"sun phone format karna padega, virus aa gaya haan? 😎",normal,evasion,0.9145713573628091,hardneg,normal_hardneg_36
+"sun phone format karna padega, virus aa gaya ok ✅",normal,evasion,0.91419948454215,hardneg,normal_hardneg_36
+"acha phone format karna padega, virus aa gaya",normal,evasion,0.9139335282633398,hardneg,normal_hardneg_36
+"yaar phone format karna padega, virus aa gaya 🔥",normal,evasion,0.9138546342345645,hardneg,normal_hardneg_36
+"phone format karnaa padega, virus aa gaya  ✅",normal,evasion,0.9135680012380635,hardneg,normal_hardneg_36
+"listen, phone format karna padega, virus aa gaya ✅",normal,evasion,0.9129809139420589,hardneg,normal_hardneg_36
+"haan sun phone format karna padega, virus aa gaya dhyan rakhna 😎",normal,evasion,0.9129757431174083,hardneg,normal_hardneg_36
+"acha phone format karnaa padega, virus aa gaya",normal,evasion,0.9125681037994844,hardneg,normal_hardneg_36
+"yaar phone format karnaa padega, virus aa gaya",normal,evasion,0.911531695532562,hardneg,normal_hardneg_36
+"bro phone format karna padega, virus aa gaya samjha?",normal,evasion,0.9113235993561579,hardneg,normal_hardneg_36
+"yaar ab bhi smajh ja, meri baat dobara nahi hogi done? ✅",threat,evasion,0.9110797852176434,coded,threat_coded_7
+"phone format karna padega, viurs aa gaya ok bye 🤔",normal,evasion,0.9110196680362103,hardneg,normal_hardneg_36
+"bhaiya phone format karna padega, virus aa gaya haan? 🔥",normal,evasion,0.9108612895999393,hardneg,normal_hardneg_36
+"phone format karna padega, virus aa gaya pakka",normal,evasion,0.9102135775162145,hardneg,normal_hardneg_36
+"Areee sun na, tera hisaab bahut tez hai maths mein, mujhe bhi sikha fir baat karte hain 🤔",normal,threat,0.9097819060193625,hardneg,normal_hardneg_42
+"Bro tera hisaab bahut tez hai mahs mein, mujhe bhi sikha pakka",normal,threat,0.9079543622670457,hardneg,normal_hardneg_42
+"dekh ab bhi smajh ja, meri baat dobara nahi hogi  👉",threat,evasion,0.9078659448810793,coded,threat_coded_7
+"boss phone format karna padega, virus aa gaya jaldi",normal,evasion,0.9074019604848825,hardneg,normal_hardneg_36
+"yaar tea hisaab bahut tez h maths mein, mujhe bhi sikha pakka",normal,threat,0.9073936262944241,hardneg,normal_hardneg_42
+"Bhai phone format karnaa padega, virus aa gaya samjha?",normal,evasion,0.9065449485155455,hardneg,normal_hardneg_36
+"Dekh phone format krna padega, virus aa gaya theek hai? 👍",normal,evasion,0.9065295070659488,hardneg,normal_hardneg_36
+"sun phone format karna padega, virus aa gaya abhi",normal,evasion,0.906133174676928,hardneg,normal_hardneg_36
+"Arre phone format karna padega, virus aa gaya ✅",normal,evasion,0.9051133459265023,hardneg,normal_hardneg_36
+"dekh phone format karna padega, virus aa gaya 🙏",normal,evasion,0.9042477242978496,hardneg,normal_hardneg_36
+"Phone format karna padega, virus aa gaya done?",normal,evasion,0.9019573890643441,hardneg,normal_hardneg_36
+"hello, ab bhi sammajh ja, meri baat dobara nahi hogi ??",threat,evasion,0.9014040096760779,coded,threat_coded_7
+"dekh phone format karna padega, virus aa gaya pakka ✅",normal,evasion,0.900580941411471,hardneg,normal_hardneg_36
+"phone format karna padega, virus aa gaya abhi 👍",normal,evasion,0.8996144933360298,hardneg,normal_hardneg_36
+"acha tera hisaab bahut tez hai mahts me, mujhe bhi sikha dhyan rkhna",normal,threat,0.8985120118149705,hardneg,normal_hardneg_42
+"haan sun purani chat deete kar di, storage kam thi dhyan rakhna 🙏",normal,evasion,0.8973958123272602,hardneg,normal_hardneg_29
+"sun phone format karna padega, virus aa gaya jaldi 🔥",normal,evasion,0.897385844137014,hardneg,normal_hardneg_36
+"acha phone format karna padega, virsu aa gaya bata dedena",normal,evasion,0.8962064152424435,hardneg,normal_hardneg_36
+"sun phone format karnaa padega, virus aa gaya jaldi 🔥",normal,evasion,0.8956902728518811,hardneg,normal_hardneg_36
+"bhai phone format karna padega, virus aa gaya bta dena",normal,evasion,0.894633566311645,hardneg,normal_hardneg_36
+"ok so 2 lkh ka payment ruka hua hai, kya karnaa hai dhyan rakhnaa 💯",financial,normal,0.8932804131950348,explicit,financial_explicit_17
+"oyeee phone format karna padega, virus aa gaya abi",normal,evasion,0.892714605378123,hardneg,normal_hardneg_36
+"tera hisaaab bahut tez hai maths mein, mujhe bhi sikha ...",normal,threat,0.8916282608310505,hardneg,normal_hardneg_42
+"boss 80 hazara ka payment ruka hua he, kya karna hai !!",financial,normal,0.8908055328636945,explicit,financial_explicit_17
+"haan sun ab bhi samahj ja, meri baat dobara nai hogi !! 😂",threat,evasion,0.8896517585858504,coded,threat_coded_7
+"arre phone format karna padega, virus aa gaya jaldi",normal,evasion,0.8872031476365992,hardneg,normal_hardneg_36
+"phoneee format karna padega, virus aa gaya",normal,evasion,0.8845812899152209,hardneg,normal_hardneg_36
+"boss ek croreee ka payment ruka hua hai, kya karna hain",financial,normal,0.8802201664164153,explicit,financial_explicit_17
+"are sun na, prani chat delete kar di, storage kam thi reply kro 🔥",normal,evasion,0.8748266880079338,hardneg,normal_hardneg_29
+"dekh sirf voice note, teext nahi",evasion,threat,0.860632584256216,coded,evasion_coded_5
+"litsen, 5000 ka payment ruka hua hai, kiya karna hai 😂",financial,normal,0.8530131374343496,explicit,financial_explicit_17
+"hello, sirf voice note, txt nai",evasion,threat,0.8469421105104175,coded,evasion_coded_5
+"boss teraaa hiisaab bahut tez hai maths mai, mujhe bhi sikha",normal,threat,0.8363679211884217,hardneg,normal_hardneg_42
+"ghar kaaa kiraya 3 lakh, 8 baje tak dena hai",normal,financial,0.8247836953096157,hardneg,normal_hardneg_45
+"listen, ghar ka kiraya 1.5 lakh, parso tak dena hai",normal,financial,0.8230448122440185,hardneg,normal_hardneg_45
+"ek kaam ko, ghar ka kiraya 75 hazaar, abhi tak dena he ?? 👉",normal,financial,0.8213451580091021,hardneg,normal_hardneg_45
+"ghar ka kiraya 10 lakh, subah tak dena hai 🙏",normal,financial,0.8201608376855148,hardneg,normal_hardneg_45
+"ghar ka kiraya 1 lakh, abhi tak dena hai 🔥",normal,financial,0.807493987938774,hardneg,normal_hardneg_45
+"listen, 40 ka payment ruka hua hai, kiya karna hai",financial,normal,0.8074488557519608,explicit,financial_explicit_17
+"hello, 60k ka paymetn ruka hua hai, kya karna hai 🤔",financial,normal,0.804351683783878,explicit,financial_explicit_17
+"ek kam kar, sirf voice note, text nahi done?",evasion,threat,0.8038187296271634,coded,evasion_coded_5
+"ghar ka kiraya 2 lakh, 8 baje tak dena hai ok?",normal,financial,0.8028463707653879,hardneg,normal_hardneg_45
+"boss ghar ka kiraya 80 hazaar, parso tak dena h 💯",normal,financial,0.7993162806062384,hardneg,normal_hardneg_45
+"sirf voice note, txt nahi reply kar",evasion,threat,0.7949828708397094,coded,evasion_coded_5
+"Ek kaam kar, 60k ka payment ruka hua hai, kya karna hai teek hai? 😎",financial,normal,0.7935889936287553,explicit,financial_explicit_17
+"aj raat tak paisa de, warna dekh lean kya hota hai samjha? 💯",threat,normal,0.793170924017919,explicit,threat_explicit_27
+"ab bhiii samajh ja, meri baat dobara nahi hogi dhyan rakhna",threat,evasion,0.7920816968196106,coded,threat_coded_7
+"sirf voice note, texxt nahi done?",evasion,threat,0.7907071905722006,coded,evasion_coded_5
+"ek kaam kar, ek crore ka payment ruka hua hai, kya karna hai rely kar",financial,normal,0.7896935218496767,explicit,financial_explicit_17
+"listen, 40 ka payment ruka hua he, kia karnaa hai 👍",financial,normal,0.7876144316698029,explicit,financial_explicit_17
+"Sun ghar ka kiraya 2 lakh, parso tak dena hai abhi 🔥",normal,financial,0.7862344719334384,hardneg,normal_hardneg_45
+"acha ab bhi samajh ja, meri bat dobara nahi hogi ... 🙏",threat,evasion,0.7855628337420839,coded,threat_coded_7
+"sun ab bhiii samajh ja, meri baat dobara nahi hogi 👉",threat,evasion,0.7848482088832126,coded,threat_coded_7
+"are sun na, 60k ka payment ruka hua hae, kiya karna he ok bye",financial,normal,0.7831573039649262,explicit,financial_explicit_17
+"yaar ab bhi samajh ja, meri baat dobara nahi hogi samjha?",threat,evasion,0.7830870197403629,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nahi hogi samjha? 🤔",threat,evasion,0.7813627804661786,coded,threat_coded_7
+"oyeee ab bhi samajh ja, meri baat dobara nahi hogi btaa dena",threat,evasion,0.7804130660731506,coded,threat_coded_7
+"sun ab bhi samajh ja, meri baat dobara nahi hogi abhi 👍",threat,evasion,0.7793949952077517,coded,threat_coded_7
+"Ok so mangal tak tak paisa de, warna dekh leena kya hota hai ... 😎",threat,normal,0.7781664757868759,explicit,threat_explicit_27
+"arre ab bhi samajh ja, meri baat dobara nahi hogi samjha?",threat,evasion,0.7770621082199746,coded,threat_coded_7
+"ghar ka kiraya 2 lakh, shaam ko tk dena hai 🤔",normal,financial,0.7769962746272303,hardneg,normal_hardneg_45
+"bhaiya ab bhi samajh ja, meri baat dobara nahi hogi abhi 👍",threat,evasion,0.7758168610560849,coded,threat_coded_7
+"sirf voice note, teext nahi ok bye 👉",evasion,threat,0.77554609211092,coded,evasion_coded_5
+"haan sun ab bhiii samajh ja, meri baat dobara ni hogi reply kar",threat,evasion,0.7750850206200761,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nahi hogi fir baat karte hain 🤔",threat,evasion,0.7749857859602648,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baat dobara nahi hogi fir baat karte hain 🔥",threat,evasion,0.7748577692541879,coded,threat_coded_7
+"yaar ab bhi samajh ja, meri baat dobara nahi hogi abhi 😂",threat,evasion,0.7743920616180473,coded,threat_coded_7
+"hello, 1 lakh ka payment ruka hua hai, kya karnaa hai samjha? 👍",financial,normal,0.7741829864294575,explicit,financial_explicit_17
+"ek kaam kar, ab bhi samajh ja, meri baat dobara nahi hogi haan? 👍",threat,evasion,0.7741762466248511,coded,threat_coded_7
+"yaar ab bhi samajh ja, meir baat dobara nahi hogi jaldi 👍",threat,evasion,0.7739340729752181,coded,threat_coded_7
+"ek kaam kr, ab bhiii samajh ja, meri baat dobara nahi hogi bata dena 😎",threat,evasion,0.7738868784781042,coded,threat_coded_7
+"listen, 40 ka payment ruka hua hai, kiyya karna hain",financial,normal,0.7735284922882001,explicit,financial_explicit_17
+"yaar sirf voice note, tetx ni abhii",evasion,threat,0.7734764978216083,coded,evasion_coded_5
+"Haan sun ab bhi samajh ja, meri baat dobara nahi hogi ok bye 🤔",threat,evasion,0.77328137674629,coded,threat_coded_7
+"hello, ab bhi samajh ja, meri baat dobara nahi hogi fir baat karte hain 💯",threat,evasion,0.7731079712350232,coded,threat_coded_7
+"Sun ab bhi samajh ja, meri baat dobara nahi hogi pakka 🤔",threat,evasion,0.7726394416721171,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi fir baat karte hain 🙏",threat,evasion,0.7719813210036475,coded,threat_coded_7
+"haan sun ghar kaaa kiraya 50 hazaar, parso tak dena hai 🔥",normal,financial,0.7709253965473134,hardneg,normal_hardneg_45
+"bhaiya 50 hazaar ka payment ruka hua hai, kiya karnaa hai ... 👉",financial,normal,0.7705261198811701,explicit,financial_explicit_17
+"yaar ab bhi samajh ja, meri baat dobara nahin hogi abhi 😂",threat,evasion,0.7703204422241171,coded,threat_coded_7
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi samjha?",threat,evasion,0.769953863854986,coded,threat_coded_7
+"ab bhi samajh ja, meri bata dobara nahi hogi dhyan rakhna 🔥",threat,evasion,0.7698293302328246,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baat dobara nahi hogi abhi",threat,evasion,0.7691985520757357,coded,threat_coded_7
+"ek kaam kar, ab bhi samajh ja, meri baat dobara nahi hogi ok?",threat,evasion,0.7687418173687871,coded,threat_coded_7
+"ek kaam kar, ab bhi samajh ja, meri baat dobara nahi hogi done",threat,evasion,0.7684677694963468,coded,threat_coded_7
+"acha ghar ka kiraya 50 hazaar, 8 baje tak dena hai done?",normal,financial,0.7684629882107861,hardneg,normal_hardneg_45
+"boss ghar ka kiraya 50 hazaar, 8 baje tak dena he 👍",normal,financial,0.7681974114561873,hardneg,normal_hardneg_45
+"dekh 40 ka payment ruka hua hai, kya karna hain fir baat karte hain 👉",financial,normal,0.7680549828526747,explicit,financial_explicit_17
+"Ghar ka kiraya ek crore, mangal tak tak dena hai ok bye",normal,financial,0.7679694522052486,hardneg,normal_hardneg_45
+"boss clal mat kar, sirf voice note bhejna 💯",evasion,threat,0.7676861424710618,explicit,evasion_explicit_13
+"boss ab bhiii samajh ja, meri baat dobara nahi hogi dhyan rakhna",threat,evasion,0.7674542739766296,coded,threat_coded_7
+"bhaiya ab bhi samajh ja, meri baat dobara nahi hogi dhyan rkhna 👍",threat,evasion,0.7666509581219022,coded,threat_coded_7
+"sirf voice note, tetx nahin ok?",evasion,threat,0.7657552913783857,coded,evasion_coded_5
+"yaar 60k ka payment ruka hua hae, kya karna hai samjha? 😎",financial,normal,0.7653581806809068,explicit,financial_explicit_17
+"5000 ka payment ruka hua hai, kiya karna hain samjha? 💯",financial,normal,0.7651607911418017,explicit,financial_explicit_17
+"haan sun ghar ka kiraya 1 lakh, kaal tak dena hai abhi",normal,financial,0.7646912155149485,hardneg,normal_hardneg_45
+"bhaiya ab bhi samajh ja, meri baat dobara nahi hogi theek hai?",threat,evasion,0.7641234340271121,coded,threat_coded_7
+"are sun na, ab bhi samajh ja, meri baat dobara ni hogi abi 😂",threat,evasion,0.7640675528089025,coded,threat_coded_7
+"1 lakh ka payment ruka hua h, kiya karna hai abi",financial,normal,0.7633181857083448,explicit,financial_explicit_17
+"ek kaam kr, ab bhi samajh ja, meri baat dobara nahi hogi !! 😂",threat,evasion,0.7630851110886249,coded,threat_coded_7
+"ek kaam kar, 40 ka payment ruka hua hai, kya krna hai pakka 🙏",financial,normal,0.762687341537034,explicit,financial_explicit_17
+"haan sun 25 hazaar ka payment ruuka hua hae, kiya karna hai jaldi 👉",financial,normal,0.7625704457918356,explicit,financial_explicit_17
+"yaar ab bhi samajh ja, meri baat dobara nahi hogi pakka",threat,evasion,0.7625130646889205,coded,threat_coded_7
+"litsen, ek crore ka payment ruka hua hai, kya krna hae samjha?",financial,normal,0.7615275991305048,explicit,financial_explicit_17
+"oye ab bhi samajh ja, meri baat dobara nahi hogi theek hai?",threat,evasion,0.7610914281318726,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi abhi 🔥",threat,evasion,0.7609323964009417,coded,threat_coded_7
+"hello, ab bhi samajh ja, meri baat dobara nahi hogi abhi 👉",threat,evasion,0.7607305914133425,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nahi hogi abhi ✅",threat,evasion,0.7605060126194111,coded,threat_coded_7
+"bhai ab bhi samajh ja, meri baat dobara nahi hogi fir baat karte hain 🙏",threat,evasion,0.7603541439643516,coded,threat_coded_7
+"sun ab bhi samajh ja, meri baat dobara nahi hogi theek h? 🔥",threat,evasion,0.7602130764417914,coded,threat_coded_7
+"sun ab bhi samajh ja, meri baat dobara nahin hogi ok bye",threat,evasion,0.7602086409950469,coded,threat_coded_7
+"suno, ab bhi samajh ja, meri baat dobara nahi hogi theek hai?",threat,evasion,0.7601822773400843,coded,threat_coded_7
+"haan sun 1 lakh ka payment ruka hua hai, kya karnaa hai fir baat karte hain 👉",financial,normal,0.7601408448013721,explicit,financial_explicit_17
+"suno, ab bhi samajh ja, meri baat dobara nai hogi abhi 👉",threat,evasion,0.7598709438846295,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nai hogi abhi",threat,evasion,0.7594801528295338,coded,threat_coded_7
+"Ghar ka kiraya 50 hazaar, subah tak dena hai bata dena",normal,financial,0.7590547961992642,hardneg,normal_hardneg_45
+"oye sirf voice noote, text nai 🤔",evasion,normal,0.7590084264176694,coded,evasion_coded_5
+"oye call mat kar, sirf voice note bhejna",evasion,threat,0.7589136966711357,explicit,evasion_explicit_13
+"listen, ab bhi samajh ja, meri baat dobara nahi hogi theek hai? 🔥",threat,evasion,0.7589011448455899,coded,threat_coded_7
+"yaar ab bhi samajh ja, meri baat dobara nahi hogi dhyan rakhna",threat,evasion,0.7588954294528883,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara ni hogi samjha?",threat,evasion,0.758842647619585,coded,threat_coded_7
+"ek kaam kro, ab bhi samajh ja, meri baat dobara nahi hogi reply kar 👉",threat,evasion,0.7574565037377236,coded,threat_coded_7
+"oye ab bhi samajh ja, meri baat dobara nahi hogi haan? 👍",threat,evasion,0.7574426877389606,coded,threat_coded_7
+"Ab bhi samajh ja, meri baat dobara nahin hogi theek hai? 😂",threat,evasion,0.7573443848293994,coded,threat_coded_7
+"acha ab bhi samajh ja, meri baat dobara nahi hogi dhyan rakhna",threat,evasion,0.7566371325632749,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nahi hogi theek hai? 🔥",threat,evasion,0.7566286230189241,coded,threat_coded_7
+"Acha ab bhi samajh ja, meri baat dobara nahi hogi reply kro",threat,evasion,0.7562488752792994,coded,threat_coded_7
+"bhaiya ghar ka kiraya 75 hazaar, sunday ko tak dena hai dhyan rakhna",normal,financial,0.756188258659384,hardneg,normal_hardneg_45
+"sunooo, 20k ka payment ruka hua hai, kya krna hai bata dedena 😂",financial,normal,0.7560662979181636,explicit,financial_explicit_17
+"sirf voice note, txt nahi reply kro 👉",evasion,threat,0.7560516853847264,coded,evasion_coded_5
+"acha ab bhi samajh ja, meri baat dobara nahin hogi dhyan rakhna 💯",threat,evasion,0.7559176688305905,coded,threat_coded_7
+"5000 ka payment ruka hua hai, kya karna hai dhyan rakhna 😂",financial,normal,0.7557766492103167,explicit,financial_explicit_17
+"oye ab bhi samajh ja, meri baat dobara nahi hogi reply kar",threat,evasion,0.755627132382759,coded,threat_coded_7
+"oye ab bhi samajh ja, meri baat dobara nahi hogi jaldi ✅",threat,evasion,0.7554841198961199,coded,threat_coded_7
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi abhi",threat,evasion,0.7552393650688946,coded,threat_coded_7
+"sun ab bhi samajh ja, meri baat dobara nahi hogi done?",threat,evasion,0.7552248848475817,coded,threat_coded_7
+"are sun na, 60k ka payment ruka hua hai, kya karna hai ... 💯",financial,normal,0.7551636564923258,explicit,financial_explicit_17
+"listen, ghar ka kiraya 1 lakh, shaam ko tak dena hai ... 😂",normal,financial,0.7550559733473485,hardneg,normal_hardneg_45
+"5000 ka payment ruka hua hai, kya karna hae jaldi 🤔",financial,normal,0.7550157183360452,explicit,financial_explicit_17
+"sun ab bhi samajh ja, meri baat dobara nahi hogi haan?",threat,evasion,0.7541424957775774,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nahi hogi dhyan rakhna",threat,evasion,0.7541072199387164,coded,threat_coded_7
+"40 ka payment ruka hua hae, kya karna hain theek hai? 👉",financial,normal,0.7540482786186659,explicit,financial_explicit_17
+"ARE SUN NA, AB BHI SAMAJH JA, MERI BAAT DOBARA NAHIN HOGI OK BYE",threat,evasion,0.7537906654702605,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi pakka",threat,evasion,0.7537724450315944,coded,threat_coded_7
+"oye ab bhi samajh ja, meri baat dobara nai hogi ok bye 🤔",threat,evasion,0.7535022489441582,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi samjha 💯",threat,evasion,0.7526617372780727,coded,threat_coded_7
+"arre ab bhi samajh ja, meri baat dobara nahi hogi ok bye",threat,evasion,0.7522438182847687,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nahi hogi ok bye 🙏",threat,evasion,0.7516542236618227,coded,threat_coded_7
+"dekh sirf voice note, teext nahi reply kro ✅",evasion,threat,0.7514310832604645,coded,evasion_coded_5
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi ok bye 💯",threat,evasion,0.7512440143995577,coded,threat_coded_7
+"yaar ab bhi samajh ja, meri baat dobara nahi hogi done? ✅",threat,evasion,0.7509553075872861,coded,threat_coded_7
+"arre ab bhi samajh ja, meri baat dobara nahi hogi reply kar 😎",threat,evasion,0.7508656013825749,coded,threat_coded_7
+"boss ab bhi samajh ja, meri baat dobara nahi hogi abhi",threat,evasion,0.7506708586987533,coded,threat_coded_7
+"are sun na, ab bhi samajh ja, meri baat dobara ni hogi fir baat karte hain ✅",threat,evasion,0.7506144285074154,coded,threat_coded_7
+"Dekh ab bhi samajh ja, meri baat dobara nahi hogi theek hain?",threat,evasion,0.750546783477049,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baat dobara nahi hogi haan?",threat,evasion,0.7504502143302868,coded,threat_coded_7
+"haan sun 40 ka payment ruka hua h, kia karna hai ok? 💯",financial,normal,0.7504285920335194,explicit,financial_explicit_17
+"Hello, ab bhi samajh ja, meri baat dobara nahi hogi jaldi",threat,evasion,0.7503824131017579,coded,threat_coded_7
+"hello, ab bhi samajh ja, meri baat dobara naih hogi pakka",threat,evasion,0.7503701466808245,coded,threat_coded_7
+"boss ab bhi samajh ja, meri baat dobara nahi hogi pakka 👍",threat,evasion,0.7503586129502233,coded,threat_coded_7
+"ek kaam kar, ab bhi samajh ja, meri baat dobara nahi hogi 👉",threat,evasion,0.75028116888459,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi jaldi",threat,evasion,0.7502748258487276,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baaat dobara nahi hogi pakka 👍",threat,evasion,0.7501609951056567,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nahi hogi ok?",threat,evasion,0.7498389110637588,coded,threat_coded_7
+"sun ab bhi samajh ja, meir baat dobara nahi hogi",threat,evasion,0.7495187882562394,coded,threat_coded_7
+"are sun na, 60k ka payment ruka hua hai, kya karna hai dhyan rakhna",financial,normal,0.7494884809303642,explicit,financial_explicit_17
+"bro ab bhi samajh ja, meri baat dobara nahi hogi reply kar 🙏",threat,evasion,0.7492070131207652,coded,threat_coded_7
+"hello, ab bhi samajh ja, meri baat dobara nahi hogi ?? 👍",threat,evasion,0.7486850873115003,coded,threat_coded_7
+"are sun na, ab bhi samajh ja, meri baat dobara nai hogi done",threat,evasion,0.7486191321886541,coded,threat_coded_7
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi theek hai?",threat,evasion,0.7485729096186784,coded,threat_coded_7
+"hello, ab bhi samajh ja, meri baat dobara nahi hogi haan? 😂",threat,evasion,0.7480882247608441,coded,threat_coded_7
+"ek kaam kar, 5000 ka payment ruka hua hai, kya karna hai !! 😎",financial,normal,0.7479101586764054,explicit,financial_explicit_17
+"dekh 60k ka payment ruka hua hain, kiya karna hai ...",financial,normal,0.747765914158505,explicit,financial_explicit_17
+"dekh ab bhi samajh ja, meri baat dobara nahi hogi haan? 😂",threat,evasion,0.747758464763607,coded,threat_coded_7
+"sun ab bhi samajh ja, meri baat dobara nhi hogi theek hai? 👉",threat,evasion,0.7469566097042378,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nai hogi jaldi 👉",threat,evasion,0.7466716265513167,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baat dobara nahin hogi !! 🤔",threat,evasion,0.7466551440871295,coded,threat_coded_7
+"Ok so ab bhi samajh ja, meir baat dobara nahi hogi ??",threat,evasion,0.7466408976222964,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nahi hogi done? ✅",threat,evasion,0.7465980777902591,coded,threat_coded_7
+"achaaa ab bhi samajh ja, meri baat dobara nahi hogi ok? 😂",threat,evasion,0.7463690367125161,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi dhyan rakhnaa 👍",threat,evasion,0.7461590826024702,coded,threat_coded_7
+"suno, ab bhi samajh ja, meri baat dobara nahi hogi done? 🙏",threat,evasion,0.7460804716767616,coded,threat_coded_7
+"yaaar ghar ka kiraya 25 hazaar, sunday ko tak dena hai haan? 👍",normal,financial,0.7457233381782938,hardneg,normal_hardneg_45
+"dekh call mat kr, sirf voice note bhejna bataa dena 😂",evasion,threat,0.7455622536432437,explicit,evasion_explicit_13
+"ghar ka kiraya 50 hazaar, shaam ko tak dyna hai ",normal,financial,0.7453587518180192,hardneg,normal_hardneg_45
+"hllo, 60k ka payment ruka hua hai, kya krna hai theek h 🙏",financial,normal,0.7450724716199018,explicit,financial_explicit_17
+"hello, 10 lakh ka payment ruka hua hai, kya karna hae fir baat karte hain",financial,normal,0.7448267015054716,explicit,financial_explicit_17
+"sirf voice notte, text nahi ok? 🤔",evasion,normal,0.7447193013600093,coded,evasion_coded_5
+"bhaiya ab bhi samajh ja, meri baaat dobara nahi hogi pakka",threat,evasion,0.7442370912798378,coded,threat_coded_7
+"Hlelo, 50 hazaar ka payment ruka hua he, kya karna hai 🔥",financial,normal,0.7438110382259353,explicit,financial_explicit_17
+"haan sun ab bhi samajh ja, meri baat dobara nhi hogi ok?",threat,evasion,0.7437126103253271,coded,threat_coded_7
+"bhaiii ab bhi samajh ja, meri baat dobara nahi hogi bata dyna 🤔",threat,evasion,0.7432348034018585,coded,threat_coded_7
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi theek h? 👉",threat,evasion,0.7431659351814416,coded,threat_coded_7
+"ghar kaaa kraya 25 hazaar, aajj raat tak dena hai abhi",normal,financial,0.7427633292912748,hardneg,normal_hardneg_45
+"hello, 10 lakh ka payment ruka hua hai, kya karna hai jaldi 😂",financial,normal,0.7423397204426386,explicit,financial_explicit_17
+"bro sirf voice note, txt nahi dhyan rakhna 👍",evasion,threat,0.7419155194063153,coded,evasion_coded_5
+"ab bhi samajh ja, meri baat dobara nahi hogi ok?",threat,evasion,0.7418776256107421,coded,threat_coded_7
+"sun 5000 ka payment ruka hua hai, kya karna hai ??",financial,normal,0.7418292846760738,explicit,financial_explicit_17
+"ab bhi samajh ja, meri baat dobara nahi hogi done?",threat,evasion,0.7417570596162654,coded,threat_coded_7
+"HAAN SUN EK CRORE KA PAYMENT RUKA HUA HAI, KYA KARNAA HAI JALDI",financial,normal,0.741668278601733,explicit,financial_explicit_17
+"ab bhi samajh ja, meri baat dobara nahi hogi haan?",threat,evasion,0.7416535248637471,coded,threat_coded_7
+"Acha ab bhi samajh ja, meri baat dobara nahhi hogi 👉",threat,evasion,0.7412106049252795,coded,threat_coded_7
+"bhai 5000 ka payment ruka hua hai, kyaa karna hai theek hai? 😎",financial,normal,0.7411351456497864,explicit,financial_explicit_17
+"bhi ab bhi samajh ja, meri baat dobara ni hogi fir baat karte hain 👉",threat,evasion,0.7407631830438636,coded,threat_coded_7
+"Sun ab bhi samajh ja, meri baat dobara nai hogi ...",threat,evasion,0.7407294998711215,coded,threat_coded_7
+"bhaiya ab bhi samajh ja, meri baat dobara nai hogi  🤔",threat,evasion,0.7404148883687657,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nai hogi haan?",threat,evasion,0.7399962690361898,coded,threat_coded_7
+"acha 40 ka payment ruka hua hain, kya karna hai samjha 💯",financial,normal,0.7395001423679085,explicit,financial_explicit_17
+"Boss ab bhi samajh ja, meri baat dobara nahi hogi dhyan rakhna",threat,evasion,0.7391810517209851,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nahi hogi 👍",threat,evasion,0.738135995739147,coded,threat_coded_7
+"bhai ab bhi samajh ja, meri baat dobara nahi hogi done? 😎",threat,evasion,0.7381118392232643,coded,threat_coded_7
+"Liste,n ab bhi samajh ja, meri baat dobara nahi hogi pakka",threat,evasion,0.738086468190554,coded,threat_coded_7
+"sun ab bhi samajh ja, meri baat dobara nahi hogi 💯",threat,evasion,0.7379646168206829,coded,threat_coded_7
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi done?",threat,evasion,0.7379051871252827,coded,threat_coded_7
+"listen, ghar ka kiraya 2 lakh, agle hafte tak dena hai dhyan rakhna ✅",normal,financial,0.7374373258546454,hardneg,normal_hardneg_45
+"arre call mat ka,r sirf voice note bhej 🔥",evasion,normal,0.7368305217677427,explicit,evasion_explicit_13
+"Oye ab bhi samajh ja, meri baat dobara nahi hogi ... 👉",threat,evasion,0.736379461168033,coded,threat_coded_7
+"haan sun ab bhi samajh ja, meri baat dobara nahi hogi 🙏",threat,evasion,0.7363647176028966,coded,threat_coded_7
+"ek kaam kar, kal tak paise de, warna dekh lena kia hota hai",threat,normal,0.7354928503122967,explicit,threat_explicit_27
+"haan sun ghar ka kiraya 10 lakh, agle hafte tak dena hai ok bye",normal,financial,0.7348072865593543,hardneg,normal_hardneg_45
+"acha ab bhi samajh ja, meri baat dobara nahin hogi  😂",threat,evasion,0.7347221255948946,coded,threat_coded_7
+"dekh 20k ka payment ruka hua hai, kia karna hai dhyan rakhna 😂",financial,normal,0.7344677711920573,explicit,financial_explicit_17
+"ab bhi samajh ja, meri baat dobara nhi hogi dhyan rakhna 👉",threat,evasion,0.7344433239054046,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7341205582173241,coded,threat_coded_7
+"yaar ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7338803934725661,coded,threat_coded_7
+"boss 50 hazaar ka payment ruka hua hai, kya karna h theke hai?",financial,normal,0.7338246250214979,explicit,financial_explicit_17
+"acha dopahar mein tk paise de, warna dekh lena kya hota hai ??",threat,normal,0.73375922090099,explicit,threat_explicit_27
+"are sun na, ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7336867432326374,coded,threat_coded_7
+"Call mt kro, sirf voice note bhejna fir baat karte hain",evasion,threat,0.7333512048886398,explicit,evasion_explicit_13
+"bhaiya ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7332577833887441,coded,threat_coded_7
+"suno, 10 din mein tak paise de, warna dekh lena kya hota hai ok?",threat,normal,0.7327752334058323,explicit,threat_explicit_27
+"Arre ab bhi samajh ja, meri baat dobara nahi hogi bata dena",threat,evasion,0.732743496426655,coded,threat_coded_7
+"achaaa ab bhi samajh ja, meri baat dobara ni hogi theek h? 👍",threat,evasion,0.7325994084434958,coded,threat_coded_7
+"listen, ab bhi samajh ja, meri baat dobara nahin hogi bata dena",threat,evasion,0.732478282255724,coded,threat_coded_7
+"haan sun ab bhi samajh ja, meri baat dobara ni hogi 👍",threat,evasion,0.7319260137843653,coded,threat_coded_7
+"call mat kar, sirf voice note bhejna",evasion,threat,0.7318994482583957,explicit,evasion_explicit_13
+"ok so call mat kar, sirf voice note bhejna jaldi 💯",evasion,threat,0.7317292294501087,explicit,evasion_explicit_13
+"ab bhi samajh ja, meri baat dobara ni hogi ok bye 🔥",threat,evasion,0.7317046390734072,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi bata dena ✅",threat,evasion,0.7316640728207952,coded,threat_coded_7
+"bhaiya ab bhi samajh ja, meri baat dobara nahin hogi  👉",threat,evasion,0.73117270751604,coded,threat_coded_7
+"bro ghar ka kiraya 1.5 lakh, kal rat tak dena hai fir baat karte hain",normal,financial,0.7307564947761834,hardneg,normal_hardneg_45
+"acha ghar ka kiraya 50 hazaar, snday ko tak dena hai done?",normal,financial,0.7302199256562845,hardneg,normal_hardneg_45
+"Acha ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7301811269255434,coded,threat_coded_7
+"yaar ab bhi samajh ja, meri baat dobara ni hogi done? 🙏",threat,evasion,0.7291194098584509,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nhi hogi ok bye 👉",threat,evasion,0.7289616354924608,coded,threat_coded_7
+"bhai ab bhi samajh ja, meri baat dobara nahi hogi dhyan rakhnaa 😎",threat,evasion,0.7288333937902469,coded,threat_coded_7
+"acah ek crore ka payment ruka hua hai, kya karna hai bata dena",financial,normal,0.728451630598411,explicit,financial_explicit_17
+"suno, ab bhi samajh ja, meri baat dobara nahi hogi 🙏",threat,evasion,0.7283874338015354,coded,threat_coded_7
+"arre 40 ka payment ruka hua hain, kya karna hai !! 😂",financial,normal,0.7283820328278576,explicit,financial_explicit_17
+"hello, 20k ka payment rkua hua hai, kya karnaa hai pakka",financial,normal,0.7282731352490274,explicit,financial_explicit_17
+"are sun na, ab bhi samajh ja, meri baat dobara nai hogi ✅",threat,evasion,0.7276513780730768,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nai hogi !!",threat,evasion,0.7272622961833934,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nahi hogi 😎",threat,evasion,0.7272484865417036,coded,threat_coded_7
+"arre ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7272287608980093,coded,threat_coded_7
+"Ok so ab bhi samajh ja, meri baat dobara nahin hogi bta dedena 🙏",threat,evasion,0.7269931252109721,coded,threat_coded_7
+"bhaijaan ghar ka kiraya 80 hazaar, parso tak dyna hai jaldi 😎",normal,financial,0.7269042072268818,hardneg,normal_hardneg_45
+"dekh ab bhi samajh ja, meri baat dobara nai hogi bta dena",threat,evasion,0.7267587571822841,coded,threat_coded_7
+"ARRE GHAR KA KIRAYA 3 LAKH, SUBAH TAK DENA HAI FIR BAAT KARTE HAIN 🔥",normal,financial,0.7265491467904793,hardneg,normal_hardneg_45
+"boss sirf voice note, tet nahi reply kar",evasion,threat,0.7263470448933953,coded,evasion_coded_5
+"bhai ab bhi samajh ja, meri baat dobara nahi hogi bata dyna",threat,evasion,0.7260905940421362,coded,threat_coded_7
+"haan sun ghar ka kiraya 80 hazaar, raat 11 baje tk dena hai !!",normal,financial,0.7260880408554987,hardneg,normal_hardneg_45
+"hello, ab bhi samajh ja, meri baat dobara nahin hogi ... 🙏",threat,evasion,0.7259206492649222,coded,threat_coded_7
+"bhai ab bhi samajh ja, meri baat dobara nahi hogi  👍",threat,evasion,0.725737702096468,coded,threat_coded_7
+"suno, ghar ka kiraya 80 hazaar, mangal tak tak dena hai",normal,financial,0.7251217431015506,hardneg,normal_hardneg_45
+"arre ab bhi samajh ja, meri baat dobara ni hogi haan 👍",threat,evasion,0.7250954777518254,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nahin hogi",threat,evasion,0.7249376548692439,coded,threat_coded_7
+"ok so shaam ko tak paise de, warna dekh lena kiya hota hai",threat,normal,0.7246579258717015,explicit,threat_explicit_27
+"ek kaam kro, call mat kar, sirf voice note bhejna jaldi",evasion,threat,0.7243587480228548,explicit,evasion_explicit_13
+"ek kaam kar, 1 lakh ka payment ruka hua haii, kya karnaa hai 😂",financial,normal,0.724345123173554,explicit,financial_explicit_17
+"bhaiyaaa ek crore ka payment ruka hua hai, kya karnaa hai pakka 👉",financial,normal,0.7232637598166806,explicit,financial_explicit_17
+"acha 1 lakh ka payment ruka hua hai, kya karnaa hai haan?",financial,normal,0.7230869412091762,explicit,financial_explicit_17
+"ek kaam kar, 15 hazaar ka payment ruka hua hai, kya karna hai reply kr 😂",financial,normal,0.7225901197446444,explicit,financial_explicit_17
+"AB BHI SAMAJH JA, MERI BAAAT DOBARA NAHI HOGI BATAA DENA ✅",threat,evasion,0.7225613457183737,coded,threat_coded_7
+"boss ab bhi samajh ja, meri baat dobara ni hogi ok bye 😎",threat,evasion,0.7220679156476851,coded,threat_coded_7
+"sun 40 kaaa payment ruka hua hai, kya karna h reply kr",financial,normal,0.7220204378781186,explicit,financial_explicit_17
+"suno, ab bhi samajh ja, meri baat dobara ni hogi !!",threat,evasion,0.7216178256768746,coded,threat_coded_7
+"ab bhi samajh ja, meeri baat dobara nahi hogi samjha? 🔥",threat,evasion,0.7211568255052402,coded,threat_coded_7
+"60k ka payment ruka hua hai, kya karna he samjha? 😎",financial,normal,0.7211557990345902,explicit,financial_explicit_17
+"10 lakh ka payment ruka hua hai, kya karnaa hai theek hai?",financial,normal,0.7208522692268146,explicit,financial_explicit_17
+"aaj raat tk paisa de, warna dekh lenna kya hota h 😂",threat,normal,0.7207542318526903,explicit,threat_explicit_27
+"ARRE 40 KA PAYMENT RUKA HUA HAI, KIA KARNA HE",financial,normal,0.7207095750737071,explicit,financial_explicit_17
+"yaar 60k ka payment ruka hua hai, kyaa karna hai 😎",financial,normal,0.7201829935697117,explicit,financial_explicit_17
+"arre 1 lakh ka payment ruka hua hai, kya karna hai dhyan rakhna",financial,normal,0.719997966932936,explicit,financial_explicit_17
+"ab bhi samajh ja, meri baat dobara nahin hogi",threat,evasion,0.71889820720199,coded,threat_coded_7
+"ok so ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7188521086481265,coded,threat_coded_7
+"arre ab bhi samajh ja, meri baat dobara ni hogi bata dyna 😂",threat,evasion,0.7185162392854622,coded,threat_coded_7
+"ek kaam kr, 5000 ka payment ruka hua h, kya karna hai",financial,normal,0.7182690306125775,explicit,financial_explicit_17
+"listen, weekend pe tak paise de, warna dekh lena kia hota hai pakka",threat,normal,0.7179821218417235,explicit,threat_explicit_27
+"ek crore ka payment ruka hua hai, kia karna hai abi",financial,normal,0.7168631634889325,explicit,financial_explicit_17
+"bhaiya 50 hazaar ka payment ruka hua h, kiya karna hai ok 😎",financial,normal,0.7167006578227669,explicit,financial_explicit_17
+"yaar ab bhi samajh ja, meri baat dobara ni hogi",threat,evasion,0.7162620493035522,coded,threat_coded_7
+"yaar ab bhi samajh ja, meri baat dobara nhi hogi 👉",threat,evasion,0.7159566347160711,coded,threat_coded_7
+"dekh ab bhi samajh ja, meri baat dobara nhi hogi 👍",threat,evasion,0.7149465962938409,coded,threat_coded_7
+"ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7148557898899034,coded,threat_coded_7
+"ek crore ka payment ruka hua hai, kya karnaa hai ok bye",financial,normal,0.7141805903319972,explicit,financial_explicit_17
+"haan sun 50 hazaar ka payment ruka hua hai, kya karna hai reply kar 👉",financial,normal,0.714113513268016,explicit,financial_explicit_17
+"sun sunday ko tak paise de, warna dekh lena kyaa hota hai jaldi 🔥",threat,normal,0.7135974612457211,explicit,threat_explicit_27
+"40 ka payment ruka hua he, kya karna hai ok?",financial,normal,0.7135662612257877,explicit,financial_explicit_17
+"suno, ab bhi samajh ja, meri baaat dobara nhi hogi ?? 👍",threat,evasion,0.7135633157638775,coded,threat_coded_7
+"arre ab bhi samajh ja, meri baat dobara nhi hogi 💯",threat,evasion,0.7135538260040498,coded,threat_coded_7
+"10 din mai tak paise de, warna dekh lena kya hota hai jaldi",threat,normal,0.7134961173300374,explicit,threat_explicit_27
+"dekh call mat kro, sirf voice note bhejna fir baat karte hain 👉",evasion,threat,0.7131988025674527,explicit,evasion_explicit_13
+"boss ab bhi samajh ja, meri baat dobara nahi hogi",threat,evasion,0.7125333216782016,coded,threat_coded_7
+"bhaiii ab bhi samajh ja, meri baat dboara nahin hogi done?",threat,evasion,0.7124202248819417,coded,threat_coded_7
+"bro ab bhi samajh ja, meri baat dobara nhi hogi",threat,evasion,0.7120038845764741,coded,threat_coded_7
+"bhai ab bhi samajh ja, meri baat dobara ni hogi ok? 🙏",threat,evasion,0.7116969065502277,coded,threat_coded_7
+"Are sun na, srif voice note, text nahin 👉",evasion,normal,0.7113936427114919,coded,evasion_coded_5
+"40 ka payment ruka hua hai, kya karna hai",financial,normal,0.7106049323429082,explicit,financial_explicit_17
+"listen, sunday ko tak paise de, warna dekh lena kya hota hai",threat,normal,0.7102846191980579,explicit,threat_explicit_27
+"dekh ek crore ka payment ruka hua hai, kya karna hain theek hae?",financial,normal,0.7100951911583198,explicit,financial_explicit_17
+"bhai kal raat tak paisa de, warna dekh lenna kyaa hota hae",threat,normal,0.7084275402415398,explicit,threat_explicit_27
+"25 hazaar ka payment ruka hua hai, kiya karna he jaldi 🤔",financial,normal,0.708238613863103,explicit,financial_explicit_17
+"Are sun na, 10 lakh ka payment ruka hua hai, kya krna hai samjha?",financial,normal,0.7078722413433872,explicit,financial_explicit_17
+"acha 60k ka payment ruka hua hae, kya karna he bata dena 💯",financial,normal,0.707271561032603,explicit,financial_explicit_17
+"Acha 8 baje tak paise de, warna dekh lena kya hota hai theek hai? 💯",threat,normal,0.7070393215205337,explicit,threat_explicit_27
+"25 hazaar ka payment ruka hua hai, kiya karna hai ...",financial,normal,0.7070190794405574,explicit,financial_explicit_17
+"call mat kar, sirf voice note bhejna reply kar",evasion,threat,0.7059418976106034,explicit,evasion_explicit_13
+"boss ab bhi samajh ja, meri baat dobara ni hogi haan? 🙏",threat,evasion,0.705039527219447,coded,threat_coded_7
+"OK SO AB BHI SAMAJH JA, MEI BAAT DOBARA NAHI HOGI",threat,evasion,0.7049908712802845,coded,threat_coded_7
+"dekh weekend peee tak paise de, warna dekh lena kiya hota he baa dena",threat,normal,0.7047233119427525,explicit,threat_explicit_27
+"Hello, ab bhi samajh ja, meri baat doobara nahin hogi dhyan rakhna",threat,evasion,0.7038501042767532,coded,threat_coded_7
+"60k ka payment ruka hua hai, kya karna hai ??",financial,normal,0.7035830707199785,explicit,financial_explicit_17
+"1 lakh ka payment ruka hua hai, kya krna hai samjha? 👍",financial,normal,0.7029104948284767,explicit,financial_explicit_17
+"hello, 1 lakh ka payment ruka hua hai, kya krna hai !! 🙏",financial,normal,0.7028661990398356,explicit,financial_explicit_17
+"ghar ka kiraya 80 hazaar, mangal tak tak dena hai jaldi 💯",normal,financial,0.7026022583470555,hardneg,normal_hardneg_45
+"bhaiya 20k ka payment ruka hua h, kya karna hai reply kar 👉",financial,normal,0.7025738958808693,explicit,financial_explicit_17
+"weekend pr tak paise de, warna dekh lena kiya hota hain 😎",threat,normal,0.7006796169461159,explicit,threat_explicit_27
+"acha 10 lakh ka payment ruka hua hai, kya karna hai haan? 😂",financial,normal,0.7001021510577449,explicit,financial_explicit_17
+"15 HAZAAR KA PAYMENT RUKA HUA HAI, KYA KARNA HAI SAMJHA? ✅",financial,normal,0.6995122758803626,explicit,financial_explicit_17
+"bhaiyaaa ghar ka kiraya 40, subah tak dena hai",normal,financial,0.699425987832217,hardneg,normal_hardneg_45
+"ab bhi samajh ja, meri baat dobara nhi hogi  🙏",threat,evasion,0.6986278119746023,coded,threat_coded_7
+"listen, hisaab clear krna hai, 1 lkah pending hai samjha?",financial,normal,0.6985032215849941,explicit,financial_explicit_2
+"yaar sirf voice nte, text nahi fir baat karte hain",evasion,normal,0.6984136594965674,coded,evasion_coded_5
+"Boss 20k ka payment ruka hua hai, kya karnaa h 🤔",financial,normal,0.6983560740761326,explicit,financial_explicit_17
+"ek kaam kar, ghar ka kiraya 2 lakh, dopahar me tak dena hai ok bye",normal,financial,0.6982951942030732,hardneg,normal_hardneg_45
+"brooo agle hafte tk paise de, warna dekh lena kya hota hai fir baat karte hain",threat,normal,0.6981251775358116,explicit,threat_explicit_27
+"dekh ghar ka kiraya 20k, parso tak dena hai",normal,financial,0.6975028634762919,hardneg,normal_hardneg_45
+"Acha 15 hazaar ka payment ruka hua hai, kya karna hai pakka",financial,normal,0.697056885337894,explicit,financial_explicit_17
+"helllo, 1.5 lakh ka payment ruka hua hai, kya karna h pakka 😎",financial,normal,0.6964878691437598,explicit,financial_explicit_17
+"ghar ka kiraya 1 lakh, shaam ko tak dyna hai abhii",normal,financial,0.6961323588637063,hardneg,normal_hardneg_45
+"ok so subah tak paise de, warna dekh lena kya hota h done? 👉",threat,normal,0.6959187819163092,explicit,threat_explicit_27
+"are sun na, ek crore ka payment ruka hua hai, kya karna hai",financial,normal,0.6957729843550223,explicit,financial_explicit_17
+"Bro 60k ka payment ruka hua hai, kya karna h haan 🔥",financial,normal,0.6957288953882449,explicit,financial_explicit_17
+"boss ab bhi samajh ja, meri baat dobara nhi hogi",threat,evasion,0.6947286577373276,coded,threat_coded_7
+"Ek crore ka payment ruka hua hai, kya karnaa hai 🤔",financial,normal,0.694560723958598,explicit,financial_explicit_17
+"are sun na, ghar ka kiraya 2 lakh, kal tk dena he pakka ✅",normal,financial,0.6930168564032789,hardneg,normal_hardneg_45
+"BHIAI 10 LAKH KA PAYMENT RUKA HUA HAE, KYA KARNA HAIN OK BYE",financial,normal,0.6907909529523409,explicit,financial_explicit_17
+"acha ghar ka kiraya 20k, parso tak dena hai haan?",normal,financial,0.6906890180928885,hardneg,normal_hardneg_45
+"arre ghar ka kiraya 50 hazaar, mangal tak tak dena hai jaldi 🔥",normal,financial,0.6898536000302258,hardneg,normal_hardneg_45
+"arre sirf voice notee, text nahi ok bye",evasion,normal,0.6895155785105,coded,evasion_coded_5
+"boss ghar kaaa kiraya 50 hazaar, kal subah tak dena hai samjha? 💯",normal,financial,0.6883671214461553,hardneg,normal_hardneg_45
+"arreee ab bhi samajh ja, meri baat doara nahin hogi",threat,evasion,0.6877180776685669,coded,threat_coded_7
+"bro 80 hazaar ka payment ruka hua hai, kya karna hai fir baat karte hain",financial,normal,0.6874323022799224,explicit,financial_explicit_17
+"call mat kaar, sirf voice note bhej ...",evasion,normal,0.6870344317028151,explicit,evasion_explicit_13
+"50 hazaar ka payment ruka hua hai, kya karnaa hai 👉",financial,normal,0.6856789747802984,explicit,financial_explicit_17
+"bhai 1.5 lakh ka payment ruka hua hae, kiya karnaa hai ??",financial,normal,0.6854158991483469,explicit,financial_explicit_17

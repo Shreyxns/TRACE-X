@@ -1,0 +1,11 @@
+model,val_macro_f1,test_macro_f1,test_accuracy,fit_s,cv_macro_f1,cv_std
+tfidf_char+word + LinearSVC,0.6946,0.805,0.8051,6.6,0.6881,0.0538
+tfidf_char+word + LinearSVC [tuned],0.6987,0.8059,0.8062,0.0,0.6871,0.0555
+ensemble (LogReg+SVC+SGD),0.6945,0.8057,0.8049,8.2,0.6733,0.0488
+tfidf_char+word + LogReg,0.695,0.8054,0.8039,5.3,0.6655,0.0374
+tfidf_char + LogReg,0.7272,0.8155,0.8141,5.2,0.6637,0.0442
+tfidf_char+word + LogReg [tuned],0.72,0.7954,0.7929,0.0,0.6552,0.0363
+tfidf_char+word + SGD,0.7209,0.804,0.8031,4.5,0.6522,0.045
+tfidf_word + ComplementNB,0.6572,0.6659,0.6614,0.7,0.6209,0.0163
+keyword rules (hand-made),0.5169,0.4954,0.4956,0.0,,
+majority_class,0.0646,0.0615,0.1816,0.0,,
