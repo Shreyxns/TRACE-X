@@ -1,15 +1,17 @@
 
 """Synthetic dataset generator for the TRACE-X message classifier.
 
-All generated records are synthetic. A large synthetic dataset is not
-necessarily representative of real conversations. Template diversity,
-label quality, and independent real-world validation remain essential.
+Generates labelled synthetic messages for training, validation and testing.
+Supports large datasets, reproducible generation, duplicate detection,
+template-level splitting and optional external labelled CSV data.
 """
+
 import csv
 import hashlib
 import os
 import random
 import re
+
 from collections import Counter, defaultdict
 
 from .lexicon import (
@@ -30,17 +32,21 @@ _ALLOWED_SPLITS = {"train", "val", "test"}
 
 def fill(template, rng):
     """Replace template slots with randomly selected values."""
+
     def replace(match):
         slot = match.group(1)
+
         if slot not in SLOTS or not SLOTS[slot]:
             raise ValueError(f"Unknown or empty template slot: {slot}")
+
         return rng.choice(SLOTS[slot])
 
     return _SLOT_RE.sub(replace, template)
 
 
 def _typo(word, rng):
-    """Introduce a small synthetic spelling error."""
+    """Introduce a synthetic spelling error."""
+
     if len(word) < 4:
         return word
 
@@ -57,7 +63,8 @@ def _typo(word, rng):
 
 
 def add_noise(text, rng, p_variant=0.35, p_typo=0.25):
-    """Apply synthetic Hinglish spelling, casing and punctuation variation."""
+    """Apply synthetic Hinglish spelling and punctuation variation."""
+
     if not isinstance(text, str):
         raise TypeError("text must be a string.")
 
@@ -96,26 +103,24 @@ def add_noise(text, rng, p_variant=0.35, p_typo=0.25):
             r"([aeiou])(\b)",
             r"\1\1\1\2",
             result,
-            count=1,
+            count=1
         )
 
     if rng.random() < 0.15:
         result = result.rstrip("?!.")
-        
+
     return result
 
 
 def render(label, rng, frame_text=None, frames=None):
-    """Generate one synthetic message for a class.
+    """Generate one synthetic message for a label."""
 
-    `frames` can restrict the available templates, for example to test
-    templates that were excluded from the training dataset.
-    """
     if label not in LABELS:
         raise ValueError(f"Unknown label: {label}")
 
     if frame_text is None:
         source = (frames or FRAMES).get(label, {})
+
         available = {
             kind: values
             for kind, values in source.items()
@@ -123,7 +128,9 @@ def render(label, rng, frame_text=None, frames=None):
         }
 
         if not available:
-            raise ValueError(f"No available templates for label {label!r}.")
+            raise ValueError(
+                f"No available templates for label {label!r}."
+            )
 
         mix = {
             kind: KIND_MIX[label][kind]
@@ -134,13 +141,14 @@ def render(label, rng, frame_text=None, frames=None):
             raise ValueError("Template weights cannot be negative.")
 
         if sum(mix.values()) <= 0:
-            raise ValueError(f"Template weights are invalid for {label!r}.")
+            raise ValueError(f"Invalid template weights for {label!r}.")
 
         kinds = list(available)
+
         kind = rng.choices(
             kinds,
             weights=[mix[k] for k in kinds],
-            k=1,
+            k=1
         )[0]
 
         frame_text = rng.choice(available[kind])
@@ -155,27 +163,33 @@ def render(label, rng, frame_text=None, frames=None):
 
 
 def normalise(text):
-    """Normalize text for duplicate detection.
+    """Normalize messages for duplicate detection."""
 
-    Case, punctuation and repeated whitespace do not distinguish messages.
-    Unicode letters and numbers are retained.
-    """
     if not isinstance(text, str):
         raise TypeError("Text must be a string.")
 
     text = text.casefold()
     text = re.sub(r"[^\w\s]", "", text, flags=re.UNICODE)
+
     return " ".join(text.split())
 
 
 def assign_splits(items, rng, ratios=(0.70, 0.15, 0.15)):
-    """Assign items to train/val/test while handling small collections."""
+    """Assign items to train, validation and test splits."""
+
     items = list(items)
 
     if len(ratios) != 3:
-        raise ValueError("ratios must contain train, val and test proportions.")
+        raise ValueError(
+            "ratios must contain train, val and test proportions."
+        )
 
-    if any(not isinstance(x, (int, float)) or x < 0 for x in ratios):
+    if any(
+        not isinstance(x, (int, float))
+        or isinstance(x, bool)
+        or x < 0
+        for x in ratios
+    ):
         raise ValueError("Split ratios must be non-negative numbers.")
 
     total_ratio = sum(ratios)
@@ -193,14 +207,15 @@ def assign_splits(items, rng, ratios=(0.70, 0.15, 0.15)):
 
     if n == 1:
         counts = [1, 0, 0]
+
     elif n == 2:
         counts = [1, 1, 0]
+
     else:
         normalized = [x / total_ratio for x in ratios]
+
         counts = [int(n * x) for x in normalized]
 
-        # Give remaining items to the splits with the largest fractional
-        # remainders.
         remainders = [
             (n * normalized[i] - counts[i], i)
             for i in range(3)
@@ -211,10 +226,10 @@ def assign_splits(items, rng, ratios=(0.70, 0.15, 0.15)):
         for _, index in sorted(remainders, reverse=True)[:remaining]:
             counts[index] += 1
 
-        # For at least three items, try to keep every split represented.
         for empty_index in range(3):
             if counts[empty_index] == 0:
                 donor = max(range(3), key=lambda i: counts[i])
+
                 if counts[donor] > 1:
                     counts[donor] -= 1
                     counts[empty_index] += 1
@@ -236,15 +251,17 @@ def assign_splits(items, rng, ratios=(0.70, 0.15, 0.15)):
 
 
 def frame_splits(seed=42):
-    """Return deterministic frame-level split assignments."""
+    """Create deterministic template-level split assignments."""
+
     rng = random.Random(seed * 7919 + 1)
     result = {}
 
     for label in LABELS:
         for kind, frames in FRAMES[label].items():
+
             assignments = assign_splits(
                 range(len(frames)),
-                rng,
+                rng
             )
 
             for index, split in assignments.items():
@@ -254,7 +271,8 @@ def frame_splits(seed=42):
 
 
 def frame_pool(split="test", seed=42):
-    """Return templates restricted to one frame-level split."""
+    """Return templates belonging to a particular split."""
+
     if split not in _ALLOWED_SPLITS:
         raise ValueError(f"Invalid split: {split}")
 
@@ -274,7 +292,8 @@ def frame_pool(split="test", seed=42):
 
 
 def _extra_split(normalized_text):
-    """Deterministically assign an extra message to one split."""
+    """Assign external messages deterministically to a split."""
+
     digest = hashlib.sha256(
         normalized_text.encode("utf-8")
     ).hexdigest()
@@ -292,12 +311,14 @@ def _extra_split(normalized_text):
 
 
 def build_dataset(n_per_class=8000, seed=42, extra_csv=None):
-    """Build synthetic rows with columns text, label, kind, group, split."""
-    if isinstance(n_per_class, bool) or not isinstance(n_per_class, int):
-        raise ValueError("n_per_class must be an integer.")
+    """Build a labelled synthetic message dataset."""
 
-    if n_per_class <= 0:
-        raise ValueError("n_per_class must be positive.")
+    if (
+        isinstance(n_per_class, bool)
+        or not isinstance(n_per_class, int)
+        or n_per_class <= 0
+    ):
+        raise ValueError("n_per_class must be a positive integer.")
 
     if isinstance(seed, bool) or not isinstance(seed, int):
         raise ValueError("seed must be an integer.")
@@ -309,32 +330,39 @@ def build_dataset(n_per_class=8000, seed=42, extra_csv=None):
     seen_norm = set()
 
     for label in LABELS:
+
         for kind, frames in FRAMES[label].items():
-            target = round(n_per_class * KIND_MIX[label][kind])
+
+            target = round(
+                n_per_class * KIND_MIX[label][kind]
+            )
 
             if target == 0:
                 continue
 
             if not frames:
                 raise ValueError(
-                    f"No templates available for {label}/{kind}, "
-                    f"but {target} rows were requested."
+                    f"No templates available for {label}/{kind}."
                 )
 
             made = 0
             attempts = 0
             max_attempts = max(target * 30, 100)
+
             while made < target and attempts < max_attempts:
+
                 index = attempts % len(frames)
                 attempts += 1
 
-                text = render(label, rng, frames[index])
+                text = render(
+                    label,
+                    rng,
+                    frame_text=frames[index]
+                )
+
                 normalized = normalise(text)
 
-                if not normalized:
-                    continue
-
-                if normalized in seen_norm:
+                if not normalized or normalized in seen_norm:
                     continue
 
                 seen_norm.add(normalized)
@@ -344,61 +372,65 @@ def build_dataset(n_per_class=8000, seed=42, extra_csv=None):
                     "label": label,
                     "kind": kind,
                     "group": f"{label}_{kind}_{index}",
-                    "split": assignments[(label, kind, index)],
+                    "split": assignments[(label, kind, index)]
                 })
 
                 made += 1
 
             if made < target:
                 raise RuntimeError(
-                    f"Could only generate {made}/{target} unique messages "
-                    f"for label={label!r}, kind={kind!r}. "
-                    "Increase template diversity or reduce n_per_class."
+                    f"Could only generate {made}/{target} unique "
+                    f"messages for {label}/{kind}. "
+                    "Increase template diversity or reduce dataset size."
                 )
 
     if extra_csv:
-        rows.extend(load_extra(extra_csv, seen_norm))
+        rows.extend(
+            load_extra(extra_csv, seen_norm)
+        )
 
     rng.shuffle(rows)
+
     return rows
 
 
 def load_extra(csv_path, seen_norm=None):
+    """Load additional labelled messages from a CSV file.
+
+    Required columns: text, label
+    Optional column: kind
     """
-    Load additional labelled messages from a CSV file.
-
-    Expected columns:
-        text, label
-
-    Optional column:
-        kind
-
-    Duplicate normalized messages are skipped.
-    Each unique message gets a deterministic group and split.
-    """
-
-    import csv
-    import hashlib
 
     if not os.path.isfile(csv_path):
-        raise FileNotFoundError(f"Extra dataset not found: {csv_path}")
+        raise FileNotFoundError(
+            f"Extra dataset not found: {csv_path}"
+        )
 
     if seen_norm is None:
         seen_norm = set()
 
     output = []
-
     valid_labels = set(LABELS)
 
-    with open(csv_path, "r", encoding="utf-8-sig", newline="") as file:
+    with open(
+        csv_path,
+        "r",
+        encoding="utf-8-sig",
+        newline=""
+    ) as file:
+
         reader = csv.DictReader(file)
 
-        if not reader.fieldnames or not {"text", "label"}.issubset(reader.fieldnames):
+        if (
+            not reader.fieldnames
+            or not {"text", "label"}.issubset(reader.fieldnames)
+        ):
             raise ValueError(
-                "Extra CSV must contain at least 'text' and 'label' columns."
+                "Extra CSV must contain text and label columns."
             )
 
         for row_number, row in enumerate(reader, start=2):
+
             text = (row.get("text") or "").strip()
             label = (row.get("label") or "").strip().lower()
             kind = (row.get("kind") or "extra").strip().lower()
@@ -416,16 +448,13 @@ def load_extra(csv_path, seen_norm=None):
             if not normalized:
                 continue
 
-            # Skip messages already present in the dataset.
             if normalized in seen_norm:
                 continue
 
-            # Create a stable hash for this message.
             digest = hashlib.sha256(
                 normalized.encode("utf-8")
             ).hexdigest()
 
-            # Assign a deterministic split.
             split, _ = _extra_split(normalized)
 
             output.append({
@@ -433,17 +462,24 @@ def load_extra(csv_path, seen_norm=None):
                 "label": label,
                 "kind": kind or "extra",
                 "group": f"extra_{digest}",
-                "split": split,
+                "split": split
             })
 
-            # Immediately record it to prevent duplicates in this CSV.
             seen_norm.add(normalized)
 
     return output
 
+
 def check_dataset(rows):
-    """Validate dataset structure and report distribution and leakage."""
-    required = {"text", "label", "kind", "group", "split"}
+    """Validate dataset structure, distributions and leakage."""
+
+    required = {
+        "text",
+        "label",
+        "kind",
+        "group",
+        "split"
+    }
 
     by_group = defaultdict(set)
     text_splits = defaultdict(set)
@@ -458,14 +494,17 @@ def check_dataset(rows):
     seen_text = set()
 
     for index, row in enumerate(rows):
+
         if not isinstance(row, dict):
-            raise ValueError(f"Row {index} must be a dictionary.")
+            raise ValueError(
+                f"Row {index} must be a dictionary."
+            )
 
         missing = required - set(row)
 
         if missing:
             raise ValueError(
-                f"Row {index} is missing fields: {sorted(missing)}"
+                f"Row {index} missing fields: {sorted(missing)}"
             )
 
         text = row["text"]
@@ -475,10 +514,14 @@ def check_dataset(rows):
         split = row["split"]
 
         if not isinstance(text, str) or not text.strip():
-            raise ValueError(f"Row {index} contains empty or invalid text.")
+            raise ValueError(
+                f"Row {index} contains empty or invalid text."
+            )
 
         if label not in LABELS:
-            raise ValueError(f"Row {index} has unknown label: {label!r}")
+            raise ValueError(
+                f"Row {index} has unknown label: {label!r}"
+            )
 
         if not isinstance(kind, str) or not kind.strip():
             raise ValueError(f"Row {index} has invalid kind.")
@@ -487,12 +530,16 @@ def check_dataset(rows):
             raise ValueError(f"Row {index} has invalid group.")
 
         if split not in _ALLOWED_SPLITS:
-            raise ValueError(f"Row {index} has invalid split: {split!r}")
+            raise ValueError(
+                f"Row {index} has invalid split: {split!r}"
+            )
 
         normalized = normalise(text)
 
         if not normalized:
-            raise ValueError(f"Row {index} normalizes to empty text.")
+            raise ValueError(
+                f"Row {index} normalizes to empty text."
+            )
 
         if normalized in seen_text:
             duplicate_count += 1
@@ -506,6 +553,7 @@ def check_dataset(rows):
         split_counts[split] += 1
         label_counts[label] += 1
         kind_counts[kind] += 1
+
         word_lengths.append(len(text.split()))
 
     group_leakage = sum(
@@ -530,12 +578,12 @@ def check_dataset(rows):
 
     if text_leakage:
         raise AssertionError(
-            f"{text_leakage} normalized messages appear in multiple splits."
+            f"{text_leakage} messages appear in multiple splits."
         )
 
     if conflicting_labels:
         raise AssertionError(
-            f"{conflicting_labels} normalized messages have conflicting labels."
+            f"{conflicting_labels} messages have conflicting labels."
         )
 
     return {
@@ -551,5 +599,5 @@ def check_dataset(rows):
         "mean_words": (
             round(sum(word_lengths) / len(word_lengths), 1)
             if word_lengths else 0
-        ),
+        )
     }
