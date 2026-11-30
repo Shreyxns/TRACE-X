@@ -1,24 +1,31 @@
 {
- "rows": 40000,
- "by_split": {
-  "test": 5773,
-  "train": 28500,
-  "val": 5727
- },
- "by_label": {
-  "evasion": 8000,
-  "financial": 8000,
-  "narcotics": 8000,
-  "threat": 8000,
-  "normal": 8000
- },
- "by_kind": {
-  "explicit": 20800,
-  "coded": 11200,
-  "hardneg": 3600,
-  "plain": 4400
- },
- "frames": 296,
- "text_shared_across_splits": 0,
- "mean_words": 11.6
+  "rows": 40000,
+  "by_split": {
+    "test": 6089,
+    "val": 5785,
+    "train": 28126
+  },
+  "by_label": {
+    "financial": 8000,
+    "evasion": 8000,
+    "normal": 8000,
+    "narcotics": 8000,
+    "threat": 8000
+  },
+  "by_kind": {
+    "explicit": 20800,
+    "coded": 11200,
+    "plain": 4400,
+    "hardneg": 3600
+  },
+  "frames": 296,
+  "duplicate_messages": 0,
+  "group_leakage": 0,
+  "text_shared_across_splits": 0,
+  "conflicting_labels": 0,
+  "mean_words": 11.6,
+  "seed": 42,
+  "requested_per_class": 8000,
+  "extra_csv": null,
+  "dataset_file": "dataset.csv"
 }

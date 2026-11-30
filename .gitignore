@@ -1,9 +1,31 @@
+# Python
 venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Environment
 .env
+.env.*
+
+# Databases
 data/tracex.db
 data/bulk.db
+*.sqlite
+*.sqlite3
+
+# Machine learning models
 models/*.joblib
 *.bin
-.pytest_cache/
+*.pt
+*.pth
+*.h5
+*.keras
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
