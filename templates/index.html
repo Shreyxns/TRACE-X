@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>TraceX</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<style>
+ body{font-family:system-ui,sans-serif;margin:0;background:#0f1b2d;color:#e8edf0}
+ header{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:#16253b}
+ h1 span{color:#ff6b35} main{padding:20px 24px;max-width:1100px;margin:auto}
+ select,textarea,button{font:inherit;padding:8px;border-radius:6px;border:1px solid #2c3e57;background:#16253b;color:#e8edf0}
+ button{cursor:pointer;border-color:#1fb5a6;color:#1fb5a6} nav button{margin-right:6px}
+ nav button.on{background:#1fb5a6;color:#0f1b2d}
+ .card{display:inline-block;background:#16253b;padding:12px 18px;margin:0 8px 10px 0;border-radius:8px}
+ .card b{font-size:22px;display:block} .alert{background:#3a2a1a;border-left:4px solid #ff6b35;padding:8px 12px;margin:6px 0}
+ .tab{display:none;margin-top:14px} .tab.on{display:block}
+ table{width:100%;border-collapse:collapse;font-size:14px} td,th{padding:6px 8px;border-bottom:1px solid #243650;text-align:left}
+ .chip{padding:2px 8px;border-radius:10px;font-size:12px;background:#243650} .narcotics,.threat{background:#5a2330}
+ .financial{background:#5a4a23} .evasion{background:#23455a}
+ #map{height:430px;border-radius:8px} textarea{width:100%;height:90px}
+ .claim{background:#16253b;padding:12px;margin:10px 0;border-radius:8px;border-left:5px solid #888}
+ .CONTRADICTED{border-color:#e5484d} .SUPPORTED{border-color:#4ade80} .NOT_CONTRADICTED,.NO_EVIDENCE{border-color:#7c8894}
+ .ev{font-family:monospace;font-size:13px;color:#9fb3c8;margin:3px 0}
+</style></head>
+<body>
+<header><h1>Trace<span>X</span></h1><select id="caseSel"></select></header>
+<main>
+ <div id="cards"></div><div id="alerts"></div>
+ <nav id="nav"><button data-t="messages" class="on">Messages</button><button data-t="map">Map</button>
+  <button data-t="graph">Network</button><button data-t="verify">Verify a statement</button><button data-t="classify">Classify a message</button></nav>
+ <section class="tab on" id="messages"><table id="msgTable"></table></section>
+ <section class="tab" id="map"><div id="mapBox" style="height:430px"></div></section>
+ <section class="tab" id="graph"><svg id="svg" width="1000" height="430"></svg></section>
+ <section class="tab" id="verify">
+  <textarea id="stmt">I have never spoken to Kabir Sheikh. I was at home all evening on 14 August. I did not communicate with anyone about money between August 13 and 16.</textarea>
+  <p><button id="go">Check statement</button></p><div id="results"></div></section>
+ <section class="tab" id="classify">
+  <textarea id="ctext">sab chat delete kar de, kal se naya number use karunga</textarea>
+  <p><button id="cgo">Classify</button></p><div id="cres"></div></section>
+ <p style="color:#7c8894;font-size:12px">Synthetic demo data. Findings are leads that require investigator verification.</p>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+let caseId = null, map = null, layer = null;
+async function api(path, opts) { const r = await fetch(path, opts); if (!r.ok) throw new Error(path + " " + r.status); return r.json(); }
+
+async function init() {
+  const cases = await api("/api/cases"), sel = $("#caseSel");
+  cases.forEach(c => { const o = h("option", "", c.title); o.value = c.case_id; sel.appendChild(o); });
+  sel.onchange = () => load(sel.value);
+  load(cases[0].case_id);
+}
+async function load(id) { caseId = id; await Promise.all([loadSummary(), loadMessages(), loadMap(), loadGraph()]); }
+
+async function loadSummary() {
+  const s = await api(`/api/case/${caseId}/summary`), cards = $("#cards"), al = $("#alerts");
+  cards.replaceChildren(); al.replaceChildren();
+  [["Messages", s.messages], ["Calls", s.calls], ["Locations", s.locations], ["Flagged messages", s.flagged_messages], ["Burner numbers", s.burners.length]]
+    .forEach(([k, v]) => { const c = h("div", "card"); c.appendChild(h("b", "", v)); c.appendChild(h("span", "", k)); cards.appendChild(c); });
+  s.burners.forEach(b => al.appendChild(h("div", "alert", `Possible burner number ${b.contact_id}: ${b.reason}`)));
+  s.cross_case.forEach(m => al.appendChild(h("div", "alert", `Cross-case match: ${m.number} appears in ${m.cases.join(", ")}`)));
+  s.impossible_jumps.forEach(j => al.appendChild(h("div", "alert", `Impossible movement ${j.from} to ${j.to}: ${j.kmh} km/h`)));
+}
+async function loadMessages() {
+  const rows = await api(`/api/case/${caseId}/messages`), t = $("#msgTable");
+  t.replaceChildren();
+  const head = h("tr"); ["Time", "From", "To", "App", "Text", "Label", "ID"].forEach(x => head.appendChild(h("th", "", x))); t.appendChild(head);
+  rows.forEach(m => {
+    const tr = h("tr"), lab = h("td"), chip = h("span", "chip " + (m.label || ""), m.label ? `${m.label} ${Math.round((m.label_conf || 0) * 100)}%` : "not labelled");
+    lab.appendChild(chip);
+    [m.ts, m.sender, m.receiver, m.app, m.text].forEach(x => tr.appendChild(h("td", "", x))); tr.appendChild(lab); tr.appendChild(h("td", "", m.msg_id)); t.appendChild(tr);
+  });
+}
+async function loadMap() {
+  const locs = await api(`/api/case/${caseId}/locations`);
+  if (!map) { map = L.map("mapBox").setView([26.86, 81.0], 11);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "OpenStreetMap contributors"}).addTo(map); }
+  if (layer) layer.remove();
+  layer = L.layerGroup().addTo(map);
+  locs.forEach(l => L.marker([l.lat, l.lon]).bindPopup(h("div", "", `${l.loc_id} | ${l.ts} | ${l.place}`)).addTo(layer));
+  if (locs.length) { L.polyline(locs.map(l => [l.lat, l.lon])).addTo(layer); map.fitBounds(locs.map(l => [l.lat, l.lon])); }
+}
+async function loadGraph() {
+  const g = await api(`/api/case/${caseId}/graph`), svg = d3.select("#svg"); svg.selectAll("*").remove();
+  const sim = d3.forceSimulation(g.nodes).force("link", d3.forceLink(g.edges).id(d => d.id).distance(130))
+    .force("charge", d3.forceManyBody().strength(-300)).force("center", d3.forceCenter(500, 215));
+  const link = svg.append("g").selectAll("line").data(g.edges).join("line").attr("stroke", "#4a6080").attr("stroke-width", d => Math.sqrt(d.weight));
+  const node = svg.append("g").selectAll("circle").data(g.nodes).join("circle").attr("r", d => 8 + d.degree * 20).attr("fill", "#1fb5a6");
+  const lab = svg.append("g").selectAll("text").data(g.nodes).join("text").text(d => d.name).attr("fill", "#e8edf0").attr("font-size", 12);
+  sim.on("tick", () => { link.attr("x1", d => d.source.x).attr("y1", d => d.source.y).attr("x2", d => d.target.x).attr("y2", d => d.target.y);
+    node.attr("cx", d => d.x).attr("cy", d => d.y); lab.attr("x", d => d.x + 14).attr("y", d => d.y + 4); });
+}
+$("#go").onclick = async () => {
+  const out = $("#results"); out.replaceChildren(h("p", "", "Checking..."));
+  const res = await api(`/api/case/${caseId}/verify`, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({statement: $("#stmt").value})});
+  out.replaceChildren();
+  if (!res.length) out.appendChild(h("p", "", "No checkable claims were found in that statement."));
+  res.forEach(r => {
+    const c = h("div", "claim " + r.verdict);
+    c.appendChild(h("div", "", `"${r.claim}"`)); c.appendChild(h("b", "", r.verdict)); c.appendChild(h("div", "", r.explanation));
+    r.evidence.forEach(e => c.appendChild(h("div", "ev", `${e.id} | ${e.ts} | ${e.summary}`)));
+    out.appendChild(c);
+  });
+};
+$("#cgo").onclick = async () => {
+  const out = $("#cres"); out.replaceChildren(h("p", "", "Classifying..."));
+  const r = await api("/api/classify", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({text: $("#ctext").value})});
+  out.replaceChildren();
+  r.results.forEach(x => {
+    const c = h("div", "claim"); c.appendChild(h("b", "", `${x.label} (${Math.round(x.confidence * 100)}%)  [model: ${r.backend}]`));
+    Object.entries(x.probabilities).sort((a, b) => b[1] - a[1]).forEach(([k, v]) => c.appendChild(h("div", "ev", `${k}: ${Math.round(v * 100)}%`)));
+    out.appendChild(c);
+  });
+};
+document.querySelectorAll("#nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#nav button").forEach(x => x.classList.remove("on")); b.classList.add("on");
+  document.querySelectorAll(".tab").forEach(x => x.classList.remove("on")); $("#" + b.dataset.t).classList.add("on");
+  if (b.dataset.t === "map" && map) setTimeout(() => map.invalidateSize(), 50);
+});
+init();
+</script></body></html>
