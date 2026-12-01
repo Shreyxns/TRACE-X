@@ -12,3 +12,10 @@ Useful extras
   python3 ml/build_dataset.py 20000                    make a bigger dataset (100,000 rows)
   python3 ml/train_models.py                           retrain and compare all models
   open reports/ and models/metrics.json                charts and numbers from the last training run
+
+## Dashboard Access
+
+After starting the Flask application with python app.py, open http://127.0.0.1:5000 in your browser.
+
+The dashboard provides access to case summaries, messages, maps, network analysis, statement verification, and message classification.
+
