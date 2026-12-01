@@ -44,3 +44,10 @@ Synthetic data only. The dataset is large in rows but limited in sentence patter
 pattern, so scores are deliberately lower than a random split would give. Results move by 10+ points
 depending on which patterns land in the test split, so quote the cross-validation figure.
 Real UFDR parsing and real-world accuracy need lawful access to real, labelled data.
+
+## Dashboard Update (December 2026)
+
+TRACE-X includes a Flask-powered investigation dashboard with case selection, message analysis, location mapping, network visualization, statement verification, and message classification.
+
+The dashboard uses the project's existing dark navy, teal, and orange visual theme. All findings are intended as investigative leads and should be reviewed by a human investigator.
+
