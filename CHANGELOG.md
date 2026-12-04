@@ -1,12 +1,18 @@
-﻿# TRACE-X Changelog
+# TRACE-X Changelog
 
-## 2026-12-02
-- Refreshed the dashboard interface while retaining the existing color palette.
-- Documented the dashboard capabilities and browser access instructions.
+## December 2026
 
-## Existing capabilities
-- Case summaries and message review
-- Location map and contact network visualization
-- Statement verification and message classification
+### Dashboard
+- Improved the investigation dashboard UI.
+- Preserved the original dark navy, teal, and orange colour palette.
+- Added documentation for dashboard capabilities.
 
-TRACE-X uses synthetic data. Findings are investigative leads and require human review.
+### Application
+- Documented application setup and dashboard access.
+- Maintained the existing Flask-based application workflow.
+
+### Project Scope
+- Synthetic-data-based digital forensics prototype.
+- Machine learning-based message classification.
+- Case analysis, map and network visualization.
+- Statement verification with supporting record references.
